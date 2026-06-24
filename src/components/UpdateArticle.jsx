@@ -1,10 +1,11 @@
 import { useState } from "react";
 
-function UpdateArticle({ title, desc, onSubmit }) {
+function UpdateArticle({ title, desc, difficulty, onSubmit }) {
   console.log("UpdateArticle render");
   const [content, setContent] = useState({
     title: title,
     desc: desc,
+    difficulty: difficulty,
   });
   // const [newTitle, setNewTitle] = useState(title);
   // const [newDesc, setNewDesc] = useState(desc);
@@ -49,6 +50,16 @@ function UpdateArticle({ title, desc, onSubmit }) {
         <div>
           <label htmlFor="desc">desc</label>
           <textarea name="desc" id="desc" value={content.desc} onChange={handleChange}></textarea>
+        </div>
+        <div>
+          <label htmlFor="difficulty">difficulty</label>
+          <input
+            type="number"
+            name="difficulty"
+            id="difficulty"
+            value={content.difficulty}
+            onChange={handleChange}
+          />
         </div>
         <button>Submit</button>
       </form>
