@@ -34,7 +34,7 @@ function UpdateArticle({ title, desc, difficulty, onSubmit }) {
         action=""
         onSubmit={e => {
           e.preventDefault();
-          onSubmit(content.title, content.desc);
+          onSubmit(content.title, content.desc, content.difficulty);
         }}
       >
         <div>
